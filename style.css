@@ -31,7 +31,7 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;po
 .sp{flex:1}
 .nav-link{font-size:13.5px;color:var(--dim);text-decoration:none;letter-spacing:.02em;padding:6px 0}
 .nav-link:hover{color:var(--ink)}
-.ghost{font-size:13px;text-decoration:none;color:#04120F;background:var(--acc);padding:9px 16px;border-radius:2px;font-weight:600;white-space:nowrap;transition:.2s}
+.ghost{font-size:13px;text-decoration:none;color:#04120F;background:var(--acc);padding:9px 16px;border-radius:2px;font-weight:600;white-space:nowrap;letter-spacing:.05em;transition:.2s}
 .ghost:hover{box-shadow:0 0 26px rgba(79,227,193,.4)}
 
 /* hero */
@@ -91,6 +91,7 @@ h1 .em{display:block;color:var(--acc)}
 .price::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border:1px solid rgba(79,227,193,.12);border-radius:50%;pointer-events:none}
 .p-lb{font-family:var(--mono);font-size:10.5px;letter-spacing:.24em;color:var(--acc)}
 .price h2{margin-top:16px;font-size:clamp(25px,3.4vw,36px);line-height:1.24;letter-spacing:-.03em;font-weight:650}
+.price h2 b{color:var(--acc);font-weight:inherit}
 .amt{display:flex;align-items:baseline;gap:10px;margin-top:14px;font-family:var(--mono)}
 .amt b{font-size:58px;line-height:1;color:var(--acc);letter-spacing:-.03em;font-weight:600}
 .amt span{font-size:13.5px;color:var(--dim);letter-spacing:.02em}
